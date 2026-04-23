@@ -1,0 +1,17 @@
+{
+  "cloud": {
+    "framework": "nextjs"
+  },
+  "devlink": {
+    "rootDir": "./src/devlink",
+    "cssModules": true
+  },
+  "telemetry": {
+    "global": {
+      "allowTelemetry": true,
+      "lastPrompted": 1776932481041,
+      "version": "1.15.1"
+    }
+  },
+  "siteId": "69e9c305bc68cbc8cdb8b550"
+}
